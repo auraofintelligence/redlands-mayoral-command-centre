@@ -1,6 +1,8 @@
 # Redlands Mayoral Command Centre (private)
 
-Private local-only operations workspace for the Redlands mayoral campaign research and optional outreach. This repository is **not** a GitHub Pages website and must remain private.
+Local-only operations workspace for earlier Redlands mayoral research and optional outreach. **Visibility discrepancy:** GitHub currently reports this repository as public (checked 1 December 2026), although its intended boundary is private. Treat all tracked source/history as publicly accessible until the owner reviews the setting. The local server and private data store are separate from repository visibility. Do not commit private records or deploy the workspace publicly.
+
+The public Civic Lab records the 10 November decision not to contest the by-election. The 11 November command-centre update improves the Source library and groups P4A connections. These are retained working tools, not evidence of an active campaign or financial activity. No repository visibility, live data or operational settings were changed in this documentation review.
 
 ## Getting started
 
@@ -18,7 +20,7 @@ Visit **http://127.0.0.1:4183/** on the computer running the server.
 - The local server listens only on `127.0.0.1`; it does not publish a public website or automatically send messages.
 - Media discovery datasets are research references, not evidence of contact, endorsement or consent.
 - Do not publish this repo, deploy it to GitHub Pages, commit `private/`, or put credentials into source code.
-- The public campaign site lives separately at https://auraofintelligence.github.io/redlands-mayoral-campaign/.
+- The public Redlands Civic Lab (formerly the mayoral exploration) lives separately at https://auraofintelligence.github.io/redlands-mayoral-campaign/.
 
 Run `npm run ops -- status` to inspect the local private store. See `docs/CONTROL-ROOM-SERVER.md` and `docs/OPERATIONS.md` for details.
 
